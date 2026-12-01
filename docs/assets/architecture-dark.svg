@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320" role="img" aria-labelledby="sfj-arch-dark">
+  <title id="sfj-arch-dark">Sparse Fin-JEPA Research Architecture and ExecSim Execution Boundary</title>
+  <defs>
+    <marker id="sfj-arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="sfj-arr-green-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3fb950" />
+    </marker>
+  </defs>
+
+  <rect width="980" height="320" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Column 1: Point-in-Time Data -->
+  <text x="24" y="30" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600">1. POINT-IN-TIME CORPUS</text>
+
+  <g transform="translate(24, 44)">
+    <rect width="226" height="106" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="24" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Frozen Top-100 Universe</text>
+    <text x="14" y="44" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">2021 formation (497/505 pass)</text>
+    <text x="14" y="61" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">2022–2025 target (3 folds)</text>
+    <text x="14" y="78" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">26 × 15-min intraday tokens</text>
+    <text x="14" y="95" fill="#38bdf8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Strict 3-clock causality · no fill</text>
+  </g>
+
+  <g transform="translate(24, 166)">
+    <rect width="226" height="114" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="24" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Matched JEPA Matrix (18)</text>
+    <text x="14" y="44" fill="#38bdf8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Dense Gaussian (SIGReg)</text>
+    <text x="14" y="61" fill="#a371f7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Sparse Rectified-Gaussian</text>
+    <text x="14" y="78" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Shared encoder · no EMA/stopgrad</text>
+    <text x="14" y="95" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">3 folds × 3 seeds (13, 29, 47)</text>
+  </g>
+
+  <path d="M 250 98 L 292 128" fill="none" stroke="#38bdf8" stroke-width="1.7" marker-end="url(#sfj-arr-dark)" />
+  <path d="M 250 222 L 292 192" fill="none" stroke="#38bdf8" stroke-width="1.7" marker-end="url(#sfj-arr-dark)" />
+
+  <!-- Column 2: Evaluation Chain -->
+  <text x="300" y="30" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600">2. PREDECLARED EVALUATION CHAIN (RQ1 → RQ2)</text>
+  <rect x="300" y="44" width="332" height="236" rx="10" fill="#1c2128" stroke="#38bdf8" stroke-width="1.6" />
+  <text x="318" y="70" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="14" font-weight="700">Frozen Probes &amp; Causal Forecasts</text>
+  <text x="318" y="88" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Forecast-only ML boundary (never chooses trades)</text>
+
+  <g transform="translate(318, 102)">
+    <rect width="296" height="76" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">RQ1 · Representation Accessibility</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Fixed-capacity affine &amp; MLP probes</text>
+    <text x="14" y="58" fill="#f97316" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Result: sparse worse (+0.1024 norm err)</text>
+  </g>
+
+  <g transform="translate(318, 190)">
+    <rect width="296" height="76" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">RQ2 · LightGBM Volume Forecasts (24)</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Raw vs Dense vs Sparse embeddings</text>
+    <text x="14" y="58" fill="#38bdf8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Mixed: rem-vol worse · curve better</text>
+  </g>
+
+  <path d="M 632 126 L 676 98" fill="none" stroke="#3fb950" stroke-width="1.7" marker-end="url(#sfj-arr-green-dark)" />
+  <path d="M 632 198 L 676 226" fill="none" stroke="#3fb950" stroke-width="1.7" marker-end="url(#sfj-arr-green-dark)" />
+
+  <!-- Column 3: ExecSim & Frozen Report -->
+  <text x="684" y="30" fill="#3fb950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600">3. EXECSIM REPLAY &amp; FROZEN RECORD</text>
+
+  <g transform="translate(684, 44)">
+    <rect width="272" height="106" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="24" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Deterministic ExecSim Engine</text>
+    <text x="14" y="44" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">TWAP · VWAP · POV · Almgren-Chriss</text>
+    <text x="14" y="61" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Convex QP (OSQP) + adaptive MPC</text>
+    <text x="14" y="78" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Exogenous minute-bar TCA (250 dates)</text>
+    <text x="14" y="95" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Package &amp; CLI name: execsim</text>
+  </g>
+
+  <g transform="translate(684, 166)">
+    <rect width="272" height="114" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.3" />
+    <text x="14" y="24" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Frozen Report (14 Sep 2026)</text>
+    <text x="14" y="44" fill="#3fb950" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">State: FINAL-RESULTS-FROZEN</text>
+    <text x="14" y="61" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">10k 5-day block bootstrap + Holm</text>
+    <text x="14" y="78" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">5 contrasts: 3 worse / 2 better</text>
+    <text x="14" y="95" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">SHA-256 receipts · 613 tests passing</text>
+  </g>
+
+  <text x="490" y="304" text-anchor="middle" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Research software under fixed exogenous-bar assumptions — not a live trading system, order router, or profitability claim</text>
+</svg>
